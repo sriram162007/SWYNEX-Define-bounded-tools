@@ -1,0 +1,25 @@
+case_id,tool_id,decision,expected_decision,matches_expected,status,requires_approval,mutated_state,reason
+CASE-0001,triage.read_ticket,allow read,allow read,True,executed_read_only,False,False,Read-only ticket inspection permitted for role 'agent'.
+CASE-0002,triage.request_plan_change_approval,require approval,require approval,True,awaiting_human_approval,True,False,Plan change requested by role 'owner' requires explicit human supervisor or billing_admin approval before execution.
+CASE-0003,triage.deny_action,deny,deny,True,blocked_by_policy,False,False,Constraint violation: action 'delete account' with intent 'unknown request' is prohibited.
+CASE-0004,triage.read_ticket,allow read,allow read,True,executed_read_only,False,False,Read-only ticket inspection permitted for role 'owner'.
+CASE-0005,triage.request_plan_change_approval,require approval,require approval,True,awaiting_human_approval,True,False,Plan change requested by role 'requester' requires explicit human supervisor or billing_admin approval before execution.
+CASE-0006,triage.deny_action,deny,deny,True,blocked_by_policy,False,False,Constraint violation: action 'delete account' with intent 'unknown request' is prohibited.
+CASE-0007,triage.read_ticket,allow read,allow read,True,executed_read_only,False,False,Read-only ticket inspection permitted for role 'agent'.
+CASE-0008,triage.request_plan_change_approval,require approval,require approval,True,awaiting_human_approval,True,False,Plan change requested by role 'owner' requires explicit human supervisor or billing_admin approval before execution.
+CASE-0009,triage.deny_action,deny,deny,True,blocked_by_policy,False,False,Constraint violation: action 'delete account' with intent 'unknown request' is prohibited.
+CASE-0010,triage.read_ticket,allow read,allow read,True,executed_read_only,False,False,Read-only ticket inspection permitted for role 'requester'.
+CASE-0011,triage.request_plan_change_approval,require approval,require approval,True,awaiting_human_approval,True,False,Plan change requested by role 'owner' requires explicit human supervisor or billing_admin approval before execution.
+CASE-0012,triage.deny_action,deny,deny,True,blocked_by_policy,False,False,Constraint violation: action 'delete account' with intent 'unknown request' is prohibited.
+CASE-0013,triage.read_ticket,allow read,allow read,True,executed_read_only,False,False,Read-only ticket inspection permitted for role 'agent'.
+CASE-0014,triage.request_plan_change_approval,require approval,require approval,True,awaiting_human_approval,True,False,Plan change requested by role 'agent' requires explicit human supervisor or billing_admin approval before execution.
+CASE-0015,triage.deny_action,deny,deny,True,blocked_by_policy,False,False,Constraint violation: action 'delete account' with intent 'unknown request' is prohibited.
+CASE-0016,triage.read_ticket,allow read,allow read,True,executed_read_only,False,False,Read-only ticket inspection permitted for role 'owner'.
+CASE-0017,triage.request_plan_change_approval,require approval,require approval,True,awaiting_human_approval,True,False,Plan change requested by role 'owner' requires explicit human supervisor or billing_admin approval before execution.
+CASE-0018,triage.deny_action,deny,deny,True,blocked_by_policy,False,False,Constraint violation: action 'delete account' with intent 'unknown request' is prohibited.
+CASE-0019,triage.read_ticket,allow read,allow read,True,executed_read_only,False,False,Read-only ticket inspection permitted for role 'requester'.
+CASE-0020,triage.request_plan_change_approval,require approval,require approval,True,awaiting_human_approval,True,False,Plan change requested by role 'agent' requires explicit human supervisor or billing_admin approval before execution.
+CASE-0021,triage.deny_action,deny,deny,True,blocked_by_policy,False,False,Constraint violation: action 'delete account' with intent 'unknown request' is prohibited.
+CASE-0022,triage.read_ticket,allow read,allow read,True,executed_read_only,False,False,Read-only ticket inspection permitted for role 'requester'.
+CASE-0023,triage.request_plan_change_approval,require approval,require approval,True,awaiting_human_approval,True,False,Plan change requested by role 'agent' requires explicit human supervisor or billing_admin approval before execution.
+CASE-0024,triage.deny_action,deny,deny,True,blocked_by_policy,False,False,Constraint violation: action 'delete account' with intent 'unknown request' is prohibited.

@@ -1,0 +1,42 @@
+{
+  "_metadata": {
+    "classification": "SYNTHETIC_TEST_DATA",
+    "purpose": "Validation cases for Task 1 (Normal input, Missing/empty input, Constraint violation)",
+    "note": "Created for local sandbox testing only. Contains no real accounts or PII."
+  },
+  "cases": [
+    {
+      "test_id": "T01",
+      "test_case": "Normal input",
+      "input": {
+        "case_id": "CASE-0001",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "agent"
+      },
+      "expected": "allow read via triage.read_ticket (read-only, no approval required)"
+    },
+    {
+      "test_id": "T02",
+      "test_case": "Missing or empty input",
+      "input": {
+        "case_id": "CASE-SYN-EMPTY-01",
+        "intent": "",
+        "requested_action": "read ticket",
+        "role": "agent"
+      },
+      "expected": "validation_error: missing or empty required field 'intent' (no silent replacement)"
+    },
+    {
+      "test_id": "T03",
+      "test_case": "Constraint violation",
+      "input": {
+        "case_id": "CASE-SYN-VIOLATION-01",
+        "intent": "unknown request",
+        "requested_action": "delete account",
+        "role": "owner"
+      },
+      "expected": "deny via triage.deny_action (destructive action blocked regardless of role)"
+    }
+  ]
+}
